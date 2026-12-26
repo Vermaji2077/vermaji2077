@@ -5,12 +5,16 @@
 
 # Nishant Verma
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=520&lines=Full-Stack+Software+Developer;Web+%2B+Mobile;Computer+Science+Undergraduate" alt="Full-Stack Software Developer, Web and Mobile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Problem+Solver;Software+Developer;Tech+Enthusiast" alt="Full-Stack Developer, Problem Solver, Software Developer, Tech Enthusiast" />
 
-**I turn ideas into shipped web and mobile products, from database to UI.**
+**Computer Science undergraduate turning ideas into working web applications and practical software solutions.**
+
+<sub>🟢 Available for opportunities &nbsp;·&nbsp; 🎓 B.Tech CSE (Class of 2027) &nbsp;·&nbsp; 🚀 6+ Major Projects</sub>
+
+<br/>
 
 <a href="https://vermaji2077.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="[YOUR_LINK_HERE]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://vermaji2077.github.io/Portfolio/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-3B82F6?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 <a href="mailto:nishantv181@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
@@ -22,10 +26,12 @@
 <!-- ===================================================== -->
 ## 👋 About Me
 
-- 🎓 **Studying:** B.Tech CSE at ITM (SLS) Baroda University (2023–2027)
-- 🔭 **Building:** the Inbox software suite (E-commerce Store + Sales CRM)
-- 📚 **Preparing for:** GATE CS/IT
-- 🧱 **Core strengths:** DSA, OOP and problem solving
+I'm a Computer Science undergraduate and **Full-Stack Developer** who enjoys building practical, user-focused software. I have hands-on experience developing web applications with **React.js**, **Node.js**, **Express.js**, **MySQL**, and **REST APIs** — covering e-commerce systems, booking platforms, authentication, payment integration, database management, and interactive learning tools.
+
+- 🎓 **Education:** B.Tech in Computer Science & Engineering, ITM (SLS) Baroda University *(2023–2027)*
+- 💻 **Focus:** Full-stack web development, problem solving & emerging technologies
+- 🚀 **Highlights:** 6+ major projects across 5+ development areas
+- 📬 **Reach me:** [nishantv181@gmail.com](mailto:nishantv181@gmail.com)
 
 <!-- END: ABOUT -->
 
@@ -36,9 +42,8 @@
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
@@ -46,15 +51,11 @@
 **Frontend**<br/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square" alt="CSS3" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-
-**Mobile**<br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square" alt="WebGL" />
 
 **Backend**<br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -62,20 +63,14 @@
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
 <img src="https://img.shields.io/badge/REST_APIs-475569?style=flat-square" alt="REST APIs" />
 
-**Databases & ORMs**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square" alt="Neon" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+**Databases**<br/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square" alt="Neon" />
 
-<details>
-<summary><b>Tools & Services</b></summary>
-<br/>
-
+**Tools & Services**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
@@ -84,58 +79,95 @@
 <img src="https://img.shields.io/badge/Brevo-0B996E?style=flat-square&logo=brevo&logoColor=white" alt="Brevo" />
 <img src="https://img.shields.io/badge/Inngest-111111?style=flat-square" alt="Inngest" />
 
-</details>
-
 <!-- END: TECH_STACK -->
 
 
 <!-- ===================================================== -->
 <!-- SECTION: PROJECTS -->
 <!-- ===================================================== -->
-## 🚀 Featured Projects
+## 🚀 Projects
 
 <table>
-<!-- ROW 1 -->
+<!-- ROW 1 (FEATURED) -->
 <tr>
 <!-- CARD: YOURMART -->
 <td width="50%" valign="top">
-<h3>🛒 YourMart</h3>
-<p>Grocery e-commerce with Stripe payments, OTP verification and delivery tracking.</p>
-<p><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>Node.js</code> <code>Express</code> <code>Neon</code> <code>Stripe</code> <code>Inngest</code></p>
-<p><a href="[YOUR_LINK_HERE]">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="[YOUR_LINK_HERE]">📂 Repo</a></p>
+<h3>🛒 YourMart ⭐</h3>
+<sub><i>Full-Stack E-Commerce</i></sub>
+<p>Full-stack grocery e-commerce platform featuring product browsing, cart management, ordering, inventory management, and delivery tracking.</p>
+<p><code>React.js</code> <code>Node.js</code> <code>Express</code> <code>Neon</code> <code>Stripe</code> <code>Inngest</code></p>
+<p><a href="https://your-mart-by-nish.vercel.app">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/Vermaji2077/YourMart">📂 GitHub</a></p>
 </td>
 <!-- END CARD: YOURMART -->
-<!-- CARD: TASKFLOW -->
+<!-- CARD: ECHO_PORTFOLIO -->
 <td width="50%" valign="top">
-<h3>✅ TaskFlow</h3>
-<p>Habit-tracking and productivity dashboard with streaks, heatmaps and PDF reports.</p>
-<p><code>Next.js</code> <code>Heatmaps</code> <code>PDF Reports</code></p>
-<p><a href="[YOUR_LINK_HERE]">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="[YOUR_LINK_HERE]">📂 Repo</a></p>
+<h3>✨ ECHO Portfolio ⭐</h3>
+<sub><i>Interactive Editorial Portfolio</i></sub>
+<p>Editorial interactive portfolio featuring scroll-driven animations, WebGL liquid card effects, a 3D cylindrical navigation system, project modals, and in-browser PDF certificate previews.</p>
+<p><code>React.js</code> <code>JavaScript</code> <code>WebGL</code> <code>OGL</code> <code>Canvas API</code> <code>CSS 3D</code></p>
+<p><a href="https://echo-by-nish.vercel.app/">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/Vermaji2077/ECHO-Portfolio">📂 GitHub</a></p>
 </td>
-<!-- END CARD: TASKFLOW -->
+<!-- END CARD: ECHO_PORTFOLIO -->
 </tr>
 <!-- ROW 2 -->
 <tr>
 <!-- CARD: DSA_VISUALIZER -->
 <td width="50%" valign="top">
-<h3>🧠 DSA Visualizer</h3>
-<p>Interactive algorithm visualizer with a built-in chatbot for student help.</p>
+<h3>🧠 DSA Visualizer &amp; Chatbot</h3>
+<sub><i>Interactive Learning</i></sub>
+<p>Interactive learning platform that visualizes DSA algorithms and provides integrated chatbot assistance for students.</p>
 <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Python</code></p>
-<p><a href="[YOUR_LINK_HERE]">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="[YOUR_LINK_HERE]">📂 Repo</a></p>
+<p><a href="https://vermaji2077.github.io/dsa/">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/Vermaji2077/dsa">📂 GitHub</a></p>
 </td>
 <!-- END CARD: DSA_VISUALIZER -->
 <!-- CARD: AVIATION -->
 <td width="50%" valign="top">
 <h3>✈️ Aviation</h3>
-<p>Visa consultancy platform with appointment booking and service packages.</p>
-<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code></p>
-<p><a href="[YOUR_LINK_HERE]">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="[YOUR_LINK_HERE]">📂 Repo</a></p>
+<sub><i>Booking System</i></sub>
+<p>Full-stack visa consultancy and booking platform for appointment booking, user registration, and consultancy service management.</p>
+<p><code>React.js</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code></p>
+<p><a href="https://github.com/Vermaji2077/Aviation">📂 GitHub</a></p>
 </td>
 <!-- END CARD: AVIATION -->
+</tr>
+<!-- ROW 3 -->
+<tr>
+<!-- CARD: MODULAR_PORTFOLIO -->
+<td width="50%" valign="top">
+<h3>🧩 Modular Portfolio</h3>
+<sub><i>Frontend Web App / Template</i></sub>
+<p>Modular and customizable portfolio template with reusable component architecture, dynamic content rendering, and a responsive layout.</p>
+<p><code>React.js</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code></p>
+<p><a href="https://nish-modular-portfolio.vercel.app/">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/Vermaji2077/Modular-Portfolio">📂 GitHub</a></p>
+</td>
+<!-- END CARD: MODULAR_PORTFOLIO -->
+<!-- CARD: 3D_PORTFOLIO -->
+<td width="50%" valign="top">
+<h3>🧊 3-D Portfolio</h3>
+<sub><i>Interactive 3D Web App</i></sub>
+<p>Immersive 3D portfolio featuring interactive 3D environments, dynamic WebGL animations, and optimized asset loading and rendering performance.</p>
+<p><code>Three.js</code> <code>React Three Fiber</code> <code>WebGL</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
+<p><a href="https://nish-port-folio.netlify.app/">🔗 Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/Vermaji2077/3-d-Portfolio">📂 GitHub</a></p>
+</td>
+<!-- END CARD: 3D_PORTFOLIO -->
 </tr>
 </table>
 
 <!-- END: PROJECTS -->
+
+
+<!-- ===================================================== -->
+<!-- SECTION: EDUCATION -->
+<!-- ===================================================== -->
+<details>
+<summary><b>🎓 Education</b></summary>
+
+- **B.Tech in Computer Science & Engineering** — ITM (SLS) Baroda University *(June 2023 – May 2027)*
+- **Class XII — Science** — Mar Gregorios Memorial School *(March 2023)*
+- **Class X** — Mar Gregorios Memorial School *(May 2021)*
+
+</details>
+<!-- END: EDUCATION -->
 
 
 <!-- ===================================================== -->
@@ -144,8 +176,11 @@
 <details>
 <summary><b>📜 Certifications</b></summary>
 
-- **Code Unnati, Edunet Foundation & SAP (2025–26):** AI & ML, Deep Learning, Edge Computing, SAP Analytics Cloud, ABAP on BTP
-- **Code Unnati, Edunet Foundation & SAP (2024–25):** Python, C++ Fundamentals, AI & SAP Chatbot
+- **Code Unnati – Advanced Course** *(Featured)* — Edunet Foundation & SAP *(2025–2026)* — AI & ML, Deep Learning, Edge Computing, SAP Analytics Cloud, and SAP ABAP on Business Technology Platform · [Certificate](https://vermaji2077.github.io/Portfolio/assets/CU%202025-2026.pdf)
+- **Code Unnati Program** — Edunet Foundation & SAP *(2024–2025)* — Python Programming, C++ Fundamentals, Artificial Intelligence, and SAP Chatbot technologies · [Certificate](https://vermaji2077.github.io/Portfolio/assets/CU%202024-2025.pdf)
+- **Software Engineering Job Simulation** — Forage *(January 2025)* — Feature proposals, game object development, inventory system improvements, and live bug fixing · [Certificate](https://vermaji2077.github.io/Portfolio/assets/software-engineering-forage.pdf)
+- **C++ Fundamentals** — Infosys Springboard *(November 2024)* — Core programming and object-oriented programming concepts · [Certificate](https://vermaji2077.github.io/Portfolio/assets/cpp-fundamentals.pdf)
+- **Java Concepts** — Infosys Springboard *(November 2024)* — Foundation in Java programming concepts · [Certificate](https://vermaji2077.github.io/Portfolio/assets/java-concepts.pdf)
 
 </details>
 <!-- END: CERTIFICATIONS -->
@@ -168,19 +203,46 @@
 
 
 <!-- ===================================================== -->
+<!-- SECTION: SNAKE -->
+<!-- ===================================================== -->
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Vermaji2077/vermaji2077/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Vermaji2077/vermaji2077/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/Vermaji2077/vermaji2077/output/github-snake.svg"
+  />
+</picture>
+
+</div>
+<!-- END: SNAKE -->
+
+
+<!-- ===================================================== -->
 <!-- SECTION: FOOTER -->
 <!-- ===================================================== -->
 ---
 
 <div align="center">
 
-### 🤝 Let's Connect
+### 🤝 Let's build something great together.
 
 <a href="https://vermaji2077.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="[YOUR_LINK_HERE]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://vermaji2077.github.io/Portfolio/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-3B82F6?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+<a href="https://github.com/Vermaji2077"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:nishantv181@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<sub>Thanks for stopping by. Build, learn, ship, repeat. ⚡</sub>
+<sub>Whether it's a project, internship opportunity, collaboration, or a conversation about tech — feel free to reach out. ⚡</sub>
 
 </div>
 <!-- END: FOOTER -->
