@@ -7,6 +7,25 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Problem+Solver;Software+Developer;Tech+Enthusiast" alt="Full-Stack Developer, Problem Solver, Software Developer, Tech Enthusiast" />
 
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/ascii-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/ascii-light.svg"
+  />
+  <img
+    alt="Nishant Verma ASCII portrait and neofetch profile card"
+    src="./assets/ascii-dark.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
 **Computer Science undergraduate turning ideas into working web applications and practical software solutions.**
 
 <sub>🟢 Available for opportunities &nbsp;·&nbsp; 🎓 B.Tech CSE (Class of 2027) &nbsp;·&nbsp; 🚀 6+ Major Projects</sub>
