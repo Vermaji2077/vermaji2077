@@ -40,30 +40,6 @@
 <!-- END: HERO -->
 
 
-<!-- ===================================================== -->
-<!-- SECTION: ASCII_NEOFETCH -->
-<!-- ===================================================== -->
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./assets/ascii-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./assets/ascii-light.svg"
-  />
-  <img
-    alt="Nishant Verma ASCII portrait and neofetch profile card"
-    src="./assets/ascii-dark.svg"
-    width="100%"
-  />
-</picture>
-
-</div>
-<!-- END: ASCII_NEOFETCH -->
-
 
 <!-- ===================================================== -->
 <!-- SECTION: ABOUT -->
