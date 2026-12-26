@@ -7,6 +7,26 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=520&lines=%24+Full-Stack+Developer;%24+Problem+Solver;%24+Software+Developer;%24+Tech+Enthusiast" alt="Full-Stack Developer, Problem Solver, Software Developer, Tech Enthusiast" />
 
+<br/>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/ascii-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/ascii-light.svg"
+  />
+  <img
+    alt="Nishant Verma ASCII portrait and profile card"
+    src="./assets/ascii-dark.svg"
+    width="100%"
+  />
+</picture>
+
+<br/>
+
 **Computer Science undergraduate turning ideas into working web applications and practical software solutions.**
 
 <sub>`available for opportunities` &nbsp;·&nbsp; `b.tech cse '27` &nbsp;·&nbsp; `6+ shipped projects`</sub>
@@ -21,30 +41,6 @@
 </div>
 <!-- END: HERO -->
 
-
-<!-- ===================================================== -->
-<!-- SECTION: ASCII_NEOFETCH -->
-<!-- ===================================================== -->
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./assets/ascii-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./assets/ascii-light.svg"
-  />
-  <img
-    alt="Nishant Verma ASCII portrait and neofetch profile card"
-    src="./assets/ascii-dark.svg"
-    width="100%"
-  />
-</picture>
-
-</div>
-<!-- END: ASCII_NEOFETCH -->
 
 
 <!-- ===================================================== -->
