@@ -22,6 +22,31 @@
 
 
 <!-- ===================================================== -->
+<!-- SECTION: ASCII_NEOFETCH -->
+<!-- ===================================================== -->
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/ascii-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/ascii-light.svg"
+  />
+  <img
+    alt="Nishant Verma ASCII portrait and neofetch profile card"
+    src="./assets/ascii-dark.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
+<!-- END: ASCII_NEOFETCH -->
+
+
+<!-- ===================================================== -->
 <!-- SECTION: ABOUT -->
 <!-- ===================================================== -->
 ## 👋 About Me
@@ -205,7 +230,7 @@ I'm a Computer Science undergraduate and **Full-Stack Developer** who enjoys bui
 <!-- ===================================================== -->
 <!-- SECTION: SNAKE -->
 <!-- ===================================================== -->
-## 🐍 Contribution Snake
+## Nothing just Him doing his JOB!
 
 <div align="center">
 
